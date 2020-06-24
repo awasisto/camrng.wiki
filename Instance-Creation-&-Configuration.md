@@ -1,5 +1,4 @@
-Creating a NoiseBasedCamRng instance with Maximum Number of Pixels
-------------------------------------------------------------------
+### Creating a NoiseBasedCamRng instance with Maximum Number of Pixels
 
 ```kotlin
 try {
@@ -14,8 +13,7 @@ try {
 }
 ```
 
-Creating Multiple NoiseBasedCamRng instances with Specified Numbers of Pixels
------------------------------------------------------------------------------
+### Creating Multiple NoiseBasedCamRng instances with Specified Numbers of Pixels
 
 ```kotlin
 try {
@@ -29,8 +27,7 @@ try {
 }
 ```
 
-Creating a NoiseBasedCamRng instance with a Specified Whitening Method
-----------------------------------------------------------------------
+### Creating a NoiseBasedCamRng instance with a Specified Whitening Method
 
 ```kotlin
 try {
@@ -48,8 +45,7 @@ Possible `whiteningMethod` values:
 - XOR_WITH_CSPRNG
 - NONE
 
-Creating an ImageBasedCamRng instance
--------------------------------------
+### Creating an ImageBasedCamRng instance
 
 ```kotlin
 try {
@@ -59,8 +55,7 @@ try {
 }
 ```
 
-Creating a CamRng instance with a TextureView (EXPERIMENTAL)
-------------------------------------------------------------
+### Creating a CamRng instance with a TextureView (EXPERIMENTAL)
 
 ```kotlin
 textureView.surfaceTextureListener = object : TextureView.SurfaceTextureListener {
