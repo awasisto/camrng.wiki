@@ -88,7 +88,7 @@ See [Usage Cookbook](https://github.com/awasisto/camrng/wiki/Usage-Cookbook)
 
 ### Freeing resources
 
-You have to free the resources once you’re done generating numbers to avoid memory leak and overheating. The following example shows how to free the
+You have to free the resources once you are done generating numbers to avoid memory leak and overheating. The following example shows how to free the
 resources if you created a `NoiseBasedCamRng` instance on the `onStart` method.
 
 ```kotlin
