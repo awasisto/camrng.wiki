@@ -1,10 +1,8 @@
-Adding dependency
------------------
+### Adding dependency
 
 To use CamRNG in your app, add [the dependency](https://github.com/awasisto/camrng#download) in your app-level `build.gradle`.
 
-Requesting camera permission and creating a CamRng instance
------------------------------------------------------------
+### Requesting camera permission and creating a CamRng instance
 
 It is recommended to create a `CamRng` instance only when it is needed then free the resources immediately once it is not needed anymore to prevent the
 device from overheating. But if you're creating a random number generator server or you need your activity or fragment to generate numbers multiple
@@ -53,8 +51,7 @@ class MyActivity : AppCompatActivity() {
     }
 ```
 
-Using a CamRng instance
------------------------
+### Using a CamRng instance
 
 CamRNG uses RxJava 2 to output the generated data. The following example shows how to use a `CamRng` instance to show a random number between 1-6 when a
 user clicks a button.
@@ -85,8 +82,7 @@ diceRollButton.setOnClickListener {
 }
 ```
 
-Freeing resources
------------------
+### Freeing resources
 
 You have to free the resources once you’re done generating numbers to avoid memory leak and overheating. The following example shows how to free the
 resources if you created a `NoiseBasedCamRng` instance on the `onStart` method.
@@ -105,8 +101,7 @@ class MyActivity : AppCompatActivity() {
     }
 ```
 
-Full Activity Example
----------------------
+### Full Activity Example
 
 ```kotlin
 class MyActivity : AppCompatActivity() {
