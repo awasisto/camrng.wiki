@@ -4,7 +4,7 @@ To use CamRNG in your app, add [the dependency](https://github.com/awasisto/camr
 
 ### Requesting camera permission and creating a CamRng instance
 
-It is recommended to create a `CamRng` instance only when it is needed then free the resources immediately once it is not needed anymore to prevent the
+It is recommended to create a `CamRng` instance only when it is needed then free the resources immediately once you are finished with it to prevent the
 device from overheating. But if you're creating a random number generator server or you need your activity or fragment to generate numbers multiple
 times, you can create a `CamRng` instance on the `onStart` method.
 
