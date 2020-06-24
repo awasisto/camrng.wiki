@@ -14,7 +14,7 @@ camRng.getInt(until - from)
     .subscribeOn(Schedulers.newThread())
     .observeOn(AndroidSchedulers.mainThread())
     .subscribe { generatedInteger ->
-        // use generatedInteger
+        // Use generatedInteger
     }
 ```
 
@@ -45,7 +45,7 @@ camRng.getInts(until - from)
     .subscribeOn(Schedulers.newThread())
     .observeOn(AndroidSchedulers.mainThread())
     .subscribe { generatedInteger ->
-        // use generatedInteger
+        // Use generatedInteger
     }
 ```
 
@@ -64,7 +64,7 @@ val iterator = camRng.getInts(until - from)
     .blockingNext()
     .iterator()
 
-// use iterator.next()
+// Use iterator.next()
 ```
 
 Generate a Double Between 11.25 (inclusive) to 22.50 (exclusive)
@@ -83,7 +83,7 @@ camRng.getDouble()
     .subscribeOn(Schedulers.newThread())
     .observeOn(AndroidSchedulers.mainThread())
     .subscribe { generatedDouble ->
-        // use generatedDouble
+        // Use generatedDouble
     }
 
 ```
@@ -115,7 +115,7 @@ camRng.getDoubles()
     .subscribeOn(Schedulers.newThread())
     .observeOn(AndroidSchedulers.mainThread())
     .subscribe { generatedDouble ->
-        // use generatedDouble
+        // Use generatedDouble
     }
 ```
 
@@ -134,7 +134,7 @@ val iterator = camRng.getDoubles()
     .blockingNext()
     .iterator()
 
-// use iterator.next()
+// Use iterator.next()
 ```
 
 Filling a Byte Array
