@@ -1,5 +1,4 @@
-Generate an Integer Between 21 (inclusive) to 42 (exclusive)
-------------------------------------------------------------
+### Generate an Integer Between 21 (inclusive) to 42 (exclusive)
 
 #### Asynchronous
 
@@ -29,8 +28,7 @@ val until = 42
 val generatedInteger = camRng.getInt(bound = until - from).blockingGet() + from
 ```
 
-Continuously Generate Integers Between 21 (inclusive) to 42 (exclusive)
------------------------------------------------------------------------
+### Continuously Generate Integers Between 21 (inclusive) to 42 (exclusive)
 
 #### Asynchronous
 
@@ -67,8 +65,7 @@ val iterator = camRng.getInts(until - from)
 // Use iterator.next()
 ```
 
-Generate a Double Between 11.25 (inclusive) to 22.50 (exclusive)
-----------------------------------------------------------------
+### Generate a Double Between 11.25 (inclusive) to 22.50 (exclusive)
 
 #### Asynchronous
 
@@ -99,8 +96,7 @@ val until = 22.50
 val generatedDouble = camRng.getDouble().blockingGet() * (until - from) + from
 ```
 
-Continuously Generate Doubles Between 11.25 (inclusive) to 22.50 (exclusive)
-----------------------------------------------------------------------------
+### Continuously Generate Doubles Between 11.25 (inclusive) to 22.50 (exclusive)
 
 #### Asynchronous
 
@@ -137,8 +133,7 @@ val iterator = camRng.getDoubles()
 // Use iterator.next()
 ```
 
-Filling a Byte Array
---------------------
+### Filling a Byte Array
 
 #### Asynchronous
 
@@ -176,8 +171,7 @@ for (i in 0 until bytes.size) {
 }
 ```
 
-Displaying Bitrate
-------------------
+### Displaying Bitrate
 
 ```kotlin
 camRng.getBooleans()
@@ -189,8 +183,7 @@ camRng.getBooleans()
     }
 ```
 
-Determining Which Pixels Are Used by a NoiseBasedCamRng Instance
-----------------------------------------------------------------
+### Determining Which Pixels Are Used by a NoiseBasedCamRng Instance
 
 ```kotlin
 val pixel_0 = noiseBasedCamRng.pixels[0]
@@ -206,8 +199,7 @@ val pixel_2_x = pixel_2.first
 val pixel_2_y = pixel_2.second
 ```
 
-Obtaining NoiseBasedCamRng Raw Noise
-------------------------------------
+### Obtaining NoiseBasedCamRng Raw Noise
 
 ```kotlin
 noiseBasedCamRng.rawNoise
