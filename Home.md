@@ -51,6 +51,8 @@ class MyActivity : AppCompatActivity() {
     }
 ```
 
+See [Instance Creation & Configuration](https://github.com/awasisto/camrng/wiki/Instance-Creation-&-Configuration)
+
 ### Using a CamRng instance
 
 CamRNG uses RxJava 2 to output the generated data. The following example shows how to use a `CamRng` instance to show a random number between 1-6 when a
@@ -80,6 +82,8 @@ diceRollButton.setOnClickListener {
             }
         )
 }
+
+See [Usage Cookbook](https://github.com/awasisto/camrng/wiki/Usage-Cookbook)
 ```
 
 ### Freeing resources
