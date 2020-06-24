@@ -82,9 +82,9 @@ diceRollButton.setOnClickListener {
             }
         )
 }
+```
 
 See [Usage Cookbook](https://github.com/awasisto/camrng/wiki/Usage-Cookbook)
-```
 
 ### Freeing resources
 
