@@ -219,25 +219,3 @@ noiseBasedCamRng.rawNoise
         val pixel_2_brightness = it[2]
     }
 ```
-
-Displaying the Camera Stream on a TextureView (EXPERIMENTAL)
-------------------------------------------------------------
-
-```kotlin
-textureView.surfaceTextureListener = object : TextureView.SurfaceTextureListener {
-    override fun onSurfaceTextureSizeChanged(surfaceTexture: SurfaceTexture, width: Int, height: Int) {
-    }
-
-    override fun onSurfaceTextureUpdated(surfaceTexture: SurfaceTexture) {
-    }
-
-    override fun onSurfaceTextureDestroyed(surfaceTexture: SurfaceTexture): Boolean {
-        return true
-    }
-
-    override fun onSurfaceTextureAvailable(surfaceTexture: SurfaceTexture, width: Int, height: Int) {
-        NoiseBasedCamRng.addSurfaceTextures(surfaceTexture)
-        NoiseBasedCamRng.getInstance(context = this@SurfaceActivity)
-    }
-}
-```
