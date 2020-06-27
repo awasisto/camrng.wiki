@@ -41,7 +41,7 @@ class MyActivity : AppCompatActivity() {
 
     private fun onPermissionGranted() {
         try {
-            val camRng = NoiseBasedCamRng.newInstance(context = this)
+            val camRng = NoiseBasedCamRng.newInstance(this)
 
             // ...
 
@@ -145,7 +145,7 @@ class MyActivity : AppCompatActivity() {
 
     private fun onPermissionGranted() {
         try {
-            val camRng = NoiseBasedCamRng.newInstance(context = this)
+            val camRng = NoiseBasedCamRng.newInstance(this)
 
             diceRollButton.setOnClickListener {
                 compositeDisposable.add(
