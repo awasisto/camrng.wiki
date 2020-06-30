@@ -31,7 +31,7 @@ try {
 ```kotlin
 try {
     camRng = NoiseBasedCamRng.newInstance(context = this).apply {
-        whiteningMethod = NoiseBasedCamRng.WhiteningMethod.XOR_WITH_A_CSPRNG
+        whiteningMethod = NoiseBasedCamRng.WhiteningMethod.XOR_WITH_CSPRNG
     }
 } catch (e: CameraInitializationFailedException) {
     Toast.makeText(this, e.message, Toast.LENGTH_LONG).show()
