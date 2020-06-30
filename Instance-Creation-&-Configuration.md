@@ -39,8 +39,8 @@ try {
 ```
 
 Possible `whiteningMethod` values:
-- INTERPIXEL_VON_NEUMANN _(default)_
-- INTERFRAME_VON_NEUMANN
+- VON_NEUMANN _(default)_
+- INTERPIXEL_XOR
 - XOR_WITH_CSPRNG
 - NONE
 
