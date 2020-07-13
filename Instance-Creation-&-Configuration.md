@@ -16,13 +16,12 @@ try {
 
 ```kotlin
 try {
-    camRng1 = NoiseBasedCamRng.newInstance(context = this, numberOfPixels = 500)
-    camRng2 = NoiseBasedCamRng.newInstance(context = this, numberOfPixels = 300)
-    camRng3 = NoiseBasedCamRng.newInstance(context = this, numberOfPixels = 200)
+    val maxNumberOfPixels = NoiseBasedCamRng.getMaximumNumberOfUsablePixels(context = this)
+    camRng1 = NoiseBasedCamRng.newInstance(context = this, numberOfPixels = maxNumberOfPixels / 2)
+    camRng2 = NoiseBasedCamRng.newInstance(context = this, numberOfPixels = maxNumberOfPixels / 4)
+    camRng3 = NoiseBasedCamRng.newInstance(context = this, numberOfPixels = maxNumberOfPixels / 4)
 } catch (e: CameraInitializationFailedException) {
     Toast.makeText(this, e.message, Toast.LENGTH_LONG).show()
-} catch (e: NotEnoughUnusedPixelsException) {
-    Toast.makeText(this, "Unable to find enough unused pixels", Toast.LENGTH_LONG).show()
 }
 ```
 
