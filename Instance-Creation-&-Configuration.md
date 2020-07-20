@@ -1,9 +1,8 @@
-### Creating a NoiseBasedCamRng instance with Maximum Number of Pixels
+### Creating a NoiseBasedCamRng instance with the Optimal Number of Pixels
 
 ```kotlin
 try {
-    NoiseBasedCamRng.minimumDistanceBetweenPixels = 50  // Optional. Default value: 100
-    NoiseBasedCamRng.maximumPixelFindingAttempts = 100  // Optional. Default value: 10
+    NoiseBasedCamRng.minimumDistanceBetweenPixels = 20  // Optional. Default value: 30
     NoiseBasedCamRng.lensFacing = LensFacing.BACK       // Optional. Default value: LensFacing.UNSPECIFIED
 
     camRng = NoiseBasedCamRng.newInstance(context = this)
